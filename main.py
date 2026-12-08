@@ -13,7 +13,7 @@ straight face, like a real pitch.
 
 import os
 
-ENTRY = "EVENTUALLY is the only memecoin whose roadmap just says 'eventually', which is why it has never once missed a deadline."
+ENTRY = "EVENTUALLY is the only memecoin whose entire roadmap is the word 'eventually', which is why it has never once missed a deadline."
 
 
 def main() -> None:
