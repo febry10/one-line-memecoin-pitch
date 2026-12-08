@@ -1,14 +1,18 @@
 # EVENTUALLY — One-Line Memecoin Pitch
 
+[![make.fun · u-ninetynine99-n-one-line-memecoin-pitch-49a12b45](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![rank](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/febry10/one-line-memecoin-pitch/rank.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![reward](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/febry10/one-line-memecoin-pitch/reward.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+
 Entry for the make.fun competition **"One-Line Memecoin Pitch"**
 (`u-ninetynine99-n-one-line-memecoin-pitch-49a12b45`): invent a memecoin
 that does not exist and sell it in one funny sentence, max 160 characters.
 
 ## The entry
 
-> EVENTUALLY is the only memecoin whose roadmap just says 'eventually', which is why it has never once missed a deadline.
+> EVENTUALLY is the only memecoin whose entire roadmap is the word 'eventually', which is why it has never once missed a deadline.
 
-(119 characters, one line.)
+(128 characters, one line.)
 
 ## Why this line
 
